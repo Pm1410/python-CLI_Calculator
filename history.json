@@ -1,0 +1,1 @@
+[{"command": "mul", "No. 1": 5.0, "No.2": 6.0, "output": 30.0}, {"command": "sub", "No. 1": 7.0, "No.2": 3.0, "output": 4.0}, {"command": "add", "No. 1": 9.0, "No.2": 2.56, "output": 11.56}, {"command": "div", "No. 1": 5.0, "No.2": 0.0, "output": 0.8333333333333334}, {"command": "div", "No. 1": 6.0, "No.2": 5.0, "output": 1.2}]
